@@ -1,7 +1,7 @@
 This repo contains deliberatley insecure sample code for a TrailheadDX '19 presentation. 
 You really should never put this into production!
 
-## Slides
+## Slidesd
 https://speakerdeck.com/ca_peterson/apex-object-and-field-security-made-easy
 
 ## Session Recording
